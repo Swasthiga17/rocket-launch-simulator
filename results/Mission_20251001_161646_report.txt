@@ -1,0 +1,16 @@
+=== ROCKET MISSION REPORT ===
+Mission ID: Mission_20251001_161646
+Date: Wed Oct 01 16:18:01 IST 2025
+Result: FAILED
+
+FINAL STATUS:
+Stage: Failure
+Fuel: 0.0%
+Altitude: 68.1 km
+Speed: 10000 km/h
+Mission Time: 50 seconds
+
+ORBIT REQUIREMENTS:
+- Minimum Altitude: 200 km
+- Minimum Speed: 28,000 km/h
+- Current Status: Failed to reach orbit

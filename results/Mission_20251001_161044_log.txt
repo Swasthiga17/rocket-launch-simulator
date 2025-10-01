@@ -1,0 +1,4 @@
+Wed Oct 01 16:11:38 IST 2025 - Pre-launch checks completed
+Wed Oct 01 16:11:44 IST 2025 - Launch initiated
+Wed Oct 01 16:11:51 IST 2025 - Fast-forward initiated: 100 seconds
+Wed Oct 01 16:11:51 IST 2025 - MISSION FAILED - Insufficient fuel
